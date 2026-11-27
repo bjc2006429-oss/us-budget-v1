@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Everyday Budget — Your money, without the worry</title>
+<meta name="description" content="An average American household's budget, 2024: $6,545 a month across housing, transport, food and more — with a 50/30/20 calculator. Every figure from the BLS and the Census. Tap any number to see its source.">
+<meta name="theme-color" content="#f7f2e8">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="brand"><div class="logo">🏠</div><h1>Everyday Budget<small>Sorbet style · candy &amp; calm · Data: BLS / Census</small></h1></div>
+  <nav id="nav">
+    <a href="#/overview" data-r="">Overview</a>
+    <a href="#/spending" data-r="spending">Spending</a>
+    <a href="#/calculator" data-r="calculator">50/30/20 Calculator</a>
+    <a href="#/trends" data-r="trends">Trends</a>
+    <a href="#/savings" data-r="savings">Savings &amp; Goals</a>
+    <a href="#/bills" data-r="bills">Bills</a>
+    <a href="#/sources" data-r="sources">Sources</a>
+  </nav>
+</div></header>
+<main><div class="wrap" id="app"></div></main>
+<footer class="site">Everyday Budget — a regular household&rsquo;s ledger. Data: BLS Consumer Expenditure Survey 2024, Census CPS ASEC 2024, Elizabeth Warren&rsquo;s <i>All Your Worth</i> (2005). For reference only, not financial advice.</footer>
+<div class="backdrop" id="backdrop" role="dialog" aria-modal="true">
+  <div class="panel-sheet" id="panel"></div>
+</div>
+</body>
+</html>
